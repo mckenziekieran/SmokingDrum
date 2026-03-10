@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - The Smoking Drum Caribbean</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --accent-green: #009B3A;
+            --accent-yellow: #FFD700;
+            --black: #000000;
+            --charcoal: #0a0a0a;
+            --cream: #ffffff;
+            --cream-dim: rgba(255,255,255,0.7);
+            --display: 'Bebas Neue', sans-serif;
+            --accent: 'Playfair Display', serif;
+            --body: 'Outfit', sans-serif;
+            --handwritten: 'Permanent Marker', cursive;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: var(--body);
+            background: var(--charcoal);
+            color: var(--cream);
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: rgba(0,0,0,0.95);
+            border-bottom: 1px solid rgba(0,155,58,0.3);
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo-link {
+            display: block;
+        }
+        
+        .logo {
+            height: 70px;
+            width: auto;
+            transition: 0.3s;
+            filter: brightness(1.1);
+        }
+        
+        .logo:hover {
+            filter: brightness(1.3);
+            transform: scale(1.05);
+        }
+        
+        .back-link {
+            font-family: var(--display);
+            font-size: 1.2rem;
+            color: var(--cream);
+            text-decoration: none;
+            padding: 0.5rem 1.5rem;
+            background: var(--accent-green);
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        
+        .back-link:hover {
+            background: #00A83E;
+            transform: translateY(-2px);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        h1 {
+            font-family: var(--display);
+            font-size: 3rem;
+            color: var(--cream);
+            margin-bottom: 1rem;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+        
+        .subtitle {
+            font-family: var(--accent);
+            font-style: italic;
+            font-size: 1.3rem;
+            color: var(--cream-dim);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .faq-item {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(0,155,58,0.2);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        
+        .faq-item:hover {
+            border-color: rgba(0,155,58,0.4);
+        }
+        
+        .faq-question {
+            font-family: var(--display);
+            font-size: 1.4rem;
+            padding: 1.5rem 3rem 1.5rem 1.5rem;
+            cursor: pointer;
+            position: relative;
+            color: var(--cream);
+            transition: 0.3s;
+            user-select: none;
+        }
+        
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2rem;
+            font-weight: 300;
+            transition: 0.3s;
+            color: var(--accent-green);
+        }
+        
+        .faq-item.active .faq-question::after {
+            content: '−';
+        }
+        
+        .faq-question:hover {
+            color: var(--accent-yellow);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer-inner {
+            padding: 0 1.5rem 1.5rem 1.5rem;
+            color: var(--cream-dim);
+            line-height: 1.8;
+        }
+        
+        .faq-answer-inner p {
+            margin-bottom: 1rem;
+        }
+        
+        .faq-answer-inner p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .faq-answer-inner ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .faq-answer-inner li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(135deg, var(--accent-green), var(--accent-yellow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .footer {
+            background: var(--black);
+            border-top: 1px solid rgba(0,155,58,0.3);
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 4rem;
+        }
+        
+        .footer p {
+            color: var(--cream-dim);
+            font-size: 0.9rem;
+        }
+        
+        .footer a {
+            color: var(--accent-green);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .footer a:hover {
+            color: var(--accent-yellow);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .faq-question {
+                font-size: 1.2rem;
+                padding-right: 2.5rem;
+            }
+            
+            .container {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="The Smoking Drum" class="logo">
+            </a>
+            <a href="index.html" class="back-link">Back to Home</a>
+        </div>
+    </header>
+    
+    <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p class="subtitle">Everything you need to know about <span class="text-gradient">Caribbean catering</span></p>
+        
+        <div class="faq-item">
+            <div class="faq-question">What type of events do you cater?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>We cater for all types of events across Scotland! Our services include:</p>
+                    <ul>
+                        <li><strong>Private parties</strong> - birthdays, anniversaries, family gatherings</li>
+                        <li><strong>Corporate events</strong> - team building, office celebrations, meetings</li>
+                        <li><strong>Local events</strong> - markets, festivals, community gatherings</li>
+                        <li><strong>Special occasions</strong> - engagements, graduations, celebrations of all kinds</li>
+                    </ul>
+                    <p>No event is too big or too small. We bring authentic Caribbean soul to every occasion.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">How far in advance should I book?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>We recommend booking at least <strong>2-4 weeks in advance</strong> for most events, especially during busy seasons (summer and holidays).</p>
+                    <p>However, we understand that sometimes plans come together quickly! Get in touch even if your event is coming up soon - we'll do our best to accommodate you.</p>
+                    <p>For large events (50+ guests) or peak dates, booking 6-8 weeks ahead is ideal.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">What is included in your catering packages?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>Every catering package is tailored to your needs, but typically includes:</p>
+                    <ul>
+                        <li>Authentic Caribbean dishes prepared fresh on the day</li>
+                        <li>Professional setup and service</li>
+                        <li>All serving equipment and disposables (if needed)</li>
+                        <li>Delivery within our service area</li>
+                        <li>Our signature sauces and seasonings</li>
+                    </ul>
+                    <p>We work with you to create the perfect menu for your event and budget.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Do you cater for dietary requirements?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>Absolutely! We're happy to accommodate various dietary needs including:</p>
+                    <ul>
+                        <li>Vegetarian and vegan options</li>
+                        <li>Gluten-free dishes</li>
+                        <li>Halal preparations</li>
+                        <li>Nut-free options</li>
+                        <li>Other specific allergies or restrictions</li>
+                    </ul>
+                    <p>Just let us know your requirements when you book, and we'll make sure everyone can enjoy the Caribbean heat!</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">What areas do you serve in Scotland?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>We're based in Scotland and serve locations across the country. After 6 years of success in England, we're excited to bring authentic Caribbean flavours to Scottish events!</p>
+                    <p>For specific travel arrangements and any additional travel fees for distant locations, please contact us with your event details. We're always willing to travel for the right event!</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">How does pricing work?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>Our pricing depends on several factors:</p>
+                    <ul>
+                        <li>Number of guests</li>
+                        <li>Menu selection (dishes and portions)</li>
+                        <li>Service style (buffet, served, etc.)</li>
+                        <li>Event location and setup requirements</li>
+                        <li>Any special requests or customizations</li>
+                    </ul>
+                    <p>We offer competitive rates and work with various budgets. Get in touch for a personalized quote - we'll create a package that fits your needs and budget perfectly.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Can I customise the menu?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>Yes! We love creating custom menus. While we have signature dishes we're known for, we're flexible and can adjust:</p>
+                    <ul>
+                        <li>Spice levels (from mild to extra hot)</li>
+                        <li>Dish combinations and portions</li>
+                        <li>Side dishes and accompaniments</li>
+                        <li>Special Caribbean dishes you have in mind</li>
+                    </ul>
+                    <p>Share your vision with us, and we'll craft a menu that's perfect for your event.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Do you provide equipment and setup?</div>
+            <div class="faq-answer">
+                <div class="faq-answer-inner">
+                    <p>Yes! We handle all the details so you can enjoy your event stress-free:</p>
+                    <ul>
+                        <li>Professional buffet setup (if required)</li>
+                        <li>Serving equipment and utensils</li>
+                        <li>Disposable plates, cutlery, and napkins (or we can coordinate with your chosen supplier)</li>
+                        <li>Setup and breakdown/cleanup</li>
+                    </ul>
+                    <p>For specific equipment needs (tables, linens, etc.), we can discuss options during booking. Our goal is to make your event as smooth and delicious as possible!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>&copy; 2026 Smoking Drum Caribbean. All rights reserved.</p>
+        <p style="margin-top: 0.5rem;">Questions? Email us at <a href="mailto:caribbeancatering@gmail.com">caribbeancatering@gmail.com</a> or WhatsApp <a href="https://wa.me/447933503467" target="_blank" rel="noopener">+44 7933 503467</a></p>
+    </footer>
+    
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const answer = item.querySelector('.faq-answer');
+                const isActive = item.classList.contains('active');
+                
+                // Close all other items
+                document.querySelectorAll('.faq-item').forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                    }
+                });
+                
+                // Toggle current item
+                if (isActive) {
+                    item.classList.remove('active');
+                    answer.style.maxHeight = null;
+                } else {
+                    item.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

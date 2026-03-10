@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smoking Drum Caribbean | Authentic Caribbean BBQ Catering in Scotland</title>
+    <meta name="description" content="6 years of Caribbean fire, now in Scotland. Authentic jerk BBQ catering for events, parties, and corporate functions.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://smokingdrumcaribbean.com/">
+    <meta property="og:title" content="Smoking Drum Caribbean | Authentic Caribbean BBQ Catering in Scotland">
+    <meta property="og:description" content="6 years of Caribbean fire, now in Scotland. Authentic jerk BBQ, wedding catering, food truck, and homemade sauces.">
+    <meta property="og:image" content="https://smokingdrumcaribbean.com/images/food/01-hero-full-plate-jerk-chicken.webp">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://smokingdrumcaribbean.com/">
+    <meta property="twitter:title" content="Smoking Drum Caribbean | Authentic Caribbean BBQ Catering in Scotland">
+    <meta property="twitter:description" content="6 years of Caribbean fire, now in Scotland. Authentic jerk BBQ, wedding catering, food truck, and homemade sauces.">
+    <meta property="twitter:image" content="https://smokingdrumcaribbean.com/images/food/01-hero-full-plate-jerk-chicken.webp">
+    
+    <!-- Favicon - CLIENT: Add your favicon files -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Minimalist Color Palette */
+            --black: #000000;
+            --charcoal: #0a0a0a;
+            --accent-green: #009B3A;
+            --accent-yellow: #FFD700;
+            --cream: #ffffff;
+            --cream-dim: rgba(255,255,255,0.7);
+            /* Typography */
+            --display: 'Bebas Neue', sans-serif;
+            --accent: 'Playfair Display', serif;
+            --body: 'Outfit', sans-serif;
+            --handwritten: 'Permanent Marker', cursive;
+        }
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--body); background: var(--black); color: var(--cream); font-size: 1.05rem; line-height: 1.9; overflow-x: hidden; }
+        ::selection { background: var(--accent-yellow); color: var(--black); }
+        
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .section-padding { padding: 80px 0; }
+        .text-gradient { color: var(--accent-yellow); }
+        
+        /* Ambient Background - Removed */
+        
+        /* Navigation */
+        .nav { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; padding: 1rem 0; transition: 0.4s ease; background: transparent; }
+        .nav.scrolled { background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(0,155,58,0.3); }
+        .nav-inner { display: flex; align-items: center; justify-content: center; position: relative; }
+        .nav-logo { height: 95px; width: auto; transition: 0.3s; filter: brightness(1.1); }
+        .nav-logo:hover { filter: brightness(1.3); transform: scale(1.05); }
+        .nav-links { position: fixed; inset: 0; width: 100%; height: 100vh; background: rgba(0,0,0,0.85); backdrop-filter: blur(20px); display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 4rem 2rem; transition: 0.4s; list-style: none; gap: 1.5rem; opacity: 0; pointer-events: none; transform: translateY(-20px); }
+        .nav-links.active { opacity: 1; pointer-events: all; transform: translateY(0); }
+        .nav-link { 
+            font-family: var(--handwritten); 
+            font-size: 1.6rem; 
+            color: var(--cream); 
+            text-decoration: none; 
+            position: relative; 
+            padding: 0.8rem 4rem; 
+            transition: all 0.3s ease;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.5);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.4), inset 0 2px 0 rgba(255,255,255,0.15), inset 0 -2px 0 rgba(0,0,0,0.2);
+            text-align: center;
+            min-width: 300px;
+        }
+        /* Alternating arrow directions */
+        li:nth-child(odd) .nav-link {
+            clip-path: polygon(0 0, calc(100% - 25px) 0, 100% 50%, calc(100% - 25px) 100%, 0 100%, 15px 50%);
+        }
+        li:nth-child(even) .nav-link {
+            clip-path: polygon(25px 0, 100% 0, calc(100% - 15px) 50%, 100% 100%, 25px 100%, 0 50%);
+        }
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 50%, rgba(0,0,0,0.2) 100%);
+            pointer-events: none;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                repeating-linear-gradient(90deg, rgba(139,69,19,0.15) 0px, rgba(205,133,63,0.1) 1px, transparent 2px, transparent 4px, rgba(139,69,19,0.15) 5px),
+                repeating-linear-gradient(0deg, rgba(101,67,33,0.08) 0px, transparent 1px, transparent 5px, rgba(101,67,33,0.08) 6px),
+                linear-gradient(180deg, rgba(210,180,140,0.05) 0%, transparent 100%);
+            pointer-events: none;
+        }
+        li:nth-child(2) .nav-link { background: linear-gradient(135deg, #C1440E, #FF5722, #FF6B35); color: var(--cream); transform: rotate(-2deg); }
+        li:nth-child(3) .nav-link { background: linear-gradient(135deg, #006B2E, #009B3A, #00A83E); color: var(--cream); transform: rotate(1.5deg); }
+        li:nth-child(4) .nav-link { background: linear-gradient(135deg, #D4AF37, #FFD700, #F4D03F); color: var(--black); transform: rotate(-1deg); }
+        li:nth-child(5) .nav-link { background: linear-gradient(135deg, #C1440E, #FF5722, #FF6B35); color: var(--cream); transform: rotate(2deg); }
+        li:nth-child(6) .nav-link { background: linear-gradient(135deg, #006B2E, #009B3A, #00A83E); color: var(--cream); transform: rotate(-1.5deg); }
+        li:nth-child(7) .nav-link { background: linear-gradient(135deg, #D4AF37, #FFD700, #F4D03F); color: var(--black); transform: rotate(1deg); }
+        .nav-link:hover { 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5), inset 0 2px 0 rgba(255,255,255,0.25), inset 0 -2px 0 rgba(0,0,0,0.3);
+        }
+        li:nth-child(2) .nav-link:hover { transform: rotate(-4deg) scale(1.08); }
+        li:nth-child(3) .nav-link:hover { transform: rotate(3deg) scale(1.08); }
+        li:nth-child(4) .nav-link:hover { transform: rotate(-2deg) scale(1.08); }
+        li:nth-child(5) .nav-link:hover { transform: rotate(4deg) scale(1.08); }
+        li:nth-child(6) .nav-link:hover { transform: rotate(-3deg) scale(1.08); }
+        li:nth-child(7) .nav-link:hover { transform: rotate(2deg) scale(1.08); }
+        .nav-cta { display: none; }
+        .nav-toggle { display: flex; flex-direction: column; gap: 6px; cursor: pointer; padding: 10px; z-index: 101; position: absolute; right: 2rem; }
+        .nav-toggle span { width: 28px; height: 2px; background: var(--cream); transition: 0.2s; }
+        .nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(6px,6px); }
+        .nav-toggle.active span:nth-child(2) { opacity: 0; }
+        .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(6px,-6px); }
+        
+        /* Burger Menu Logo */
+        .nav-menu-logo { list-style: none; margin-bottom: 2rem; }
+        .burger-logo { 
+            height: 180px; 
+            width: 180px; 
+            object-fit: contain;
+            filter: drop-shadow(0 8px 20px rgba(0,0,0,0.6));
+        }
+        
+        /* Palm Leaf Decorative Corners - Full Silhouette Fronds */
+        .palm-corner-tl::before,
+        .palm-corner-br::after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"%3E%3Cg fill="%23000000" opacity="0.15"%3E%3C!-- Main stem --%3E%3Cpath d="M150,280 Q148,200 145,120 Q144,80 143,40 Q143,20 143,10 L157,10 Q157,20 157,40 Q156,80 155,120 Q152,200 150,280 Z"/%3E%3C!-- Left frond group --%3E%3Cpath d="M145,50 Q120,55 95,58 Q70,62 45,64 Q30,65 20,65 Q18,60 22,57 Q35,52 50,50 Q75,46 100,44 Q120,43 145,45 Z"/%3E%3Cpath d="M145,80 Q115,88 85,94 Q60,98 35,100 Q22,101 12,100 Q10,95 15,92 Q28,88 42,86 Q67,82 92,78 Q118,74 145,75 Z"/%3E%3Cpath d="M145,110 Q110,122 75,130 Q50,136 25,138 Q15,139 8,137 Q7,132 12,129 Q25,124 40,121 Q65,116 90,111 Q117,106 145,105 Z"/%3E%3Cpath d="M145,140 Q105,156 65,166 Q40,172 15,174 Q8,174 4,171 Q4,166 9,163 Q22,158 37,154 Q62,148 87,143 Q116,137 145,135 Z"/%3E%3Cpath d="M145,170 Q100,190 55,202 Q30,209 10,211 Q5,211 2,207 Q3,202 8,199 Q21,193 36,188 Q61,181 86,175 Q115,168 145,165 Z"/%3E%3C!-- Right frond group --%3E%3Cpath d="M155,50 Q180,55 205,58 Q230,62 255,64 Q270,65 280,65 Q282,60 278,57 Q265,52 250,50 Q225,46 200,44 Q180,43 155,45 Z"/%3E%3Cpath d="M155,80 Q185,88 215,94 Q240,98 265,100 Q278,101 288,100 Q290,95 285,92 Q272,88 258,86 Q233,82 208,78 Q182,74 155,75 Z"/%3E%3Cpath d="M155,110 Q190,122 225,130 Q250,136 275,138 Q285,139 292,137 Q293,132 288,129 Q275,124 260,121 Q235,116 210,111 Q183,106 155,105 Z"/%3E%3Cpath d="M155,140 Q195,156 235,166 Q260,172 285,174 Q292,174 296,171 Q296,166 291,163 Q278,158 263,154 Q238,148 213,143 Q184,137 155,135 Z"/%3E%3Cpath d="M155,170 Q200,190 245,202 Q270,209 290,211 Q295,211 298,207 Q297,202 292,199 Q279,193 264,188 Q239,181 214,175 Q185,168 155,165 Z"/%3E%3C/g%3E%3C/svg%3E');
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 1;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .palm-corner-tl::before { 
+            top: -20px; 
+            left: -20px; 
+        }
+        .palm-corner-br::after { 
+            bottom: -20px; 
+            right: -20px; 
+            transform: rotate(180deg); 
+        }
+        
+        /* Hero Slider */
+        .hero { min-height: 100vh; position: relative; overflow: hidden; }
+        .hero-slider { position: absolute; inset: 0; }
+        .hero-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.5s ease-in-out; }
+        .hero-slide.active { opacity: 1; }
+        .hero-slide img { width: 100%; height: 100%; object-fit: cover; }
+        .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,155,58,0.15) 40%, rgba(0,0,0,0.7) 100%); z-index: 1; }
+        .hero-content { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+        .hero-logo { height: 330px; width: auto; margin-bottom: 2rem; filter: drop-shadow(0 12px 30px rgba(0,0,0,0.7)); animation: fadeUp 1s ease-out; }
+        .hero-tagline { font-family: var(--display); font-size: clamp(3rem,10vw,6rem); color: var(--accent-green); margin-bottom: 1rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; line-height: 1; }
+        .hero-ctas { display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap; }
+        .hero-btn { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--display); font-size: 1.2rem; letter-spacing: 0.1em; padding: 1rem 2rem; text-decoration: none; transition: 0.3s; }
+        .hero-btn-primary { background: var(--accent-yellow); color: var(--black); }
+        .hero-btn-primary:hover { background: var(--accent-green); }
+        .hero-btn-secondary { background: transparent; color: var(--cream); border: 2px solid var(--cream); }
+        .hero-btn-secondary:hover { background: var(--cream); color: var(--black); }
+        .hero-dots { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 0.5rem; }
+        .hero-dot { width: 12px; height: 12px; background: rgba(255,255,255,0.5); cursor: pointer; transition: 0.3s; border: none; padding: 0; }
+        .hero-dot.active { background: var(--accent-green); }
+        @keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+        
+        .btn { font-family: var(--display); font-size: 1.1rem; letter-spacing: 0.15em; padding: 1rem 2.5rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer; transition: 0.2s; border: none; }
+        .btn-primary { background: var(--accent-green); color: var(--black); position: relative; overflow: hidden; }
+        .btn-primary:hover { background: var(--accent-yellow); }
+        .btn-secondary { background: transparent; color: var(--accent-yellow); border: 2px solid var(--accent-yellow); position: relative; }
+        .btn-secondary:hover { background: var(--accent-yellow); color: var(--black); }
+        
+        
+        /* Section styling */
+        .section-label { font-family: var(--display); font-size: 0.9rem; letter-spacing: 0.3em; color: var(--accent-green); margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; }
+        .section-label::before { content:''; width:40px; height:2px; background: var(--accent-green); }
+        .section-title { font-family: var(--accent); font-weight: 700; font-size: clamp(2rem,4vw,3rem); line-height: 1.2; margin-bottom: 1.5rem; }
+        
+        /* About */
+        .about { position: relative; background: var(--black); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; position: relative; z-index: 1; }
+        .about-text { font-size: 1.1rem; color: var(--cream-dim); margin-bottom: 2rem; line-height: 1.8; }
+        .about-text strong { color: var(--accent-green); font-weight: 600; }
+        .about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .about-feature { display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; }
+        .about-feature svg { width: 24px; height: 24px; flex-shrink: 0; }
+        .about-feature:nth-child(odd) svg { stroke: var(--accent-green); }
+        .about-feature:nth-child(even) svg { stroke: var(--accent-yellow); }
+        .about-visual { position: relative; height: 500px; }
+        .about-image-frame { position: relative; width: 100%; height: 100%; background: linear-gradient(135deg, var(--ash), var(--charcoal)); overflow: hidden; }
+        .about-image-frame::before { content:''; position:absolute; inset:0; border:3px solid var(--accent-green); }
+        .image-placeholder { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--charcoal), var(--ash)); color:var(--cream-dim); text-align:center; padding:2rem; }
+        .image-placeholder svg { width:80px; height:80px; margin-bottom:1rem; opacity:0.5; }
+        .image-placeholder span { font-size:0.9rem; opacity:0.7; }
+        .about-badge { position: absolute; bottom: -30px; right: 30px; width: 150px; height: 150px; background: var(--accent-green); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+        @keyframes badgePulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05)} }
+        .about-badge-number { font-family: var(--display); font-size: 3.5rem; line-height: 1; }
+        .about-badge-text { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+        
+        /* Services */
+        .services { position: relative; background: var(--charcoal); overflow: hidden; }
+        .services-header { text-align: center; margin-bottom: 4rem; position: relative; z-index: 1; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; position: relative; z-index: 1; }
+        .service-card { background: rgba(255,255,255,0.02); border: none; border-bottom: 3px solid transparent; padding: 2.5rem; transition: all 0.3s ease; }
+        .service-card:hover { background: rgba(255,255,255,0.05); border-bottom-color: var(--accent-yellow); }
+        .service-icon { width: 60px; height: 60px; background: transparent; border: 2px solid var(--accent-green); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; transition: 0.3s; }
+        .service-icon svg { width:32px; height:32px; stroke:var(--accent-green); transition:0.3s; }
+        .service-card:hover .service-icon { background: var(--accent-green); }
+        .service-card:hover .service-icon svg { stroke: var(--black); }
+        .service-title { font-family: var(--display); font-size: 1.5rem; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+        .service-desc { color: var(--cream-dim); font-size: 0.95rem; line-height: 1.7; }
+        .jamaica-vibe-strip { position: relative; height: 300px; background: url('images/background/tropicalview4.avif') center/cover no-repeat; display: flex; align-items: center; justify-content: center; overflow: hidden; background-size: cover; }
+        .jamaica-vibe-strip::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,155,58,0.7), rgba(254,209,0,0.5)); filter: none; }
+        .jamaica-vibe-content { position: relative; z-index: 1; text-align: center; padding: 2rem; }
+        .jamaica-vibe-content h3 { font-family: var(--display); font-size: clamp(2rem, 5vw, 3.5rem); color: var(--cream); letter-spacing: 0.1em; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .jamaica-vibe-content p { font-family: var(--accent); font-style: italic; font-size: 1.2rem; color: var(--cream); text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+        
+        
+        /* Menu */
+        .menu { position: relative; background: linear-gradient(180deg, var(--charcoal) 0%, var(--black) 100%); overflow: hidden; }
+        .menu::after { content: ''; position: absolute; bottom: 0; left: 0; width: 40%; height: 100%; background: url('images/food/02-takeaway-box-full-spread.webp') center/cover no-repeat; opacity: 0.08; mask-image: linear-gradient(to right, black, transparent); -webkit-mask-image: linear-gradient(to right, black, transparent); pointer-events: none; z-index: 0; }
+        .menu-content { display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 1; }
+        .menu-categories { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+        .menu-category { background:rgba(45,45,45,0.5); border:1px solid rgba(0,155,58,0.15); padding:2.5rem; position:relative; overflow:hidden; transition:0.4s; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+        .menu-category::after { content:''; position:absolute; bottom:0; left:0; width:100%; height:50%; background:linear-gradient(to top, rgba(255,107,53,0.05), transparent); pointer-events:none; }
+        .menu-category:hover { border-color:rgba(254,209,0,0.4); transform:translateY(-5px); box-shadow: 0 8px 30px rgba(255,107,53,0.2); }
+        .menu-category-icon { width:48px; height:48px; margin-bottom:1rem; }
+        .menu-category-icon svg { width:100%; height:100%; }
+        .menu-category:nth-child(odd) .menu-category-title { font-family: var(--display); font-size: 1.4rem; letter-spacing: 0.05em; margin-bottom: 0.5rem; color: var(--accent-green); }
+        .menu-category:nth-child(even) .menu-category-title { font-family: var(--display); font-size: 1.4rem; letter-spacing: 0.05em; margin-bottom: 0.5rem; color: var(--accent-yellow); }
+        .menu-category-desc { font-size: 0.9rem; color: var(--cream-dim); line-height: 1.6; }
+        .menu-cta-box { background:linear-gradient(135deg, rgba(255,107,53,0.1), rgba(230,57,70,0.05)); border:2px solid rgba(0,155,58,0.3); padding:3rem; text-align:center; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+        .menu-cta-title { font-family: var(--display); font-size: 2rem; margin-bottom: 1rem; }
+        .menu-cta-text { color: var(--cream-dim); margin-bottom: 2rem; line-height: 1.7; }
+        .menu-coming-soon { margin-top:2rem; padding-top:2rem; border-top:1px solid rgba(254,209,0,0.3); }
+        .menu-coming-soon p { font-size:0.9rem; color:var(--accent-yellow); display:flex; align-items:center; justify-content:center; gap:0.5rem; flex-wrap:wrap; }
+        .menu-coming-soon svg { width:18px; height:18px; }
+        
+        /* Testimonials */
+        .testimonials { position: relative; background: var(--black); overflow: hidden; }
+        .testimonials-header { text-align: center; margin-bottom: 4rem; position: relative; z-index: 1; }
+        .testimonials-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 2rem; position: relative; z-index: 1; padding-bottom: 1rem; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--accent-yellow) var(--charcoal); }
+        .testimonials-grid::-webkit-scrollbar { height: 8px; }
+        .testimonials-grid::-webkit-scrollbar-track { background: var(--charcoal); }
+        .testimonials-grid::-webkit-scrollbar-thumb { background: var(--accent-yellow); }
+        .testimonial-card { background:linear-gradient(135deg, rgba(26,26,26,0.8), rgba(45,45,45,0.4)); border:1px solid rgba(0,155,58,0.15); padding:2.5rem; position:relative; transition:0.4s; min-height: 350px; display: flex; flex-direction: column; min-width: 450px; flex-shrink: 0; scroll-snap-align: center; }
+        .testimonial-card:hover { border-color:rgba(254,209,0,0.4); }
+        .testimonial-quote { position:absolute; top:-10px; left:2rem; font-family:var(--accent); font-size:10rem; color:var(--accent-yellow); opacity:0.25; line-height:1; pointer-events:none; z-index:0; }
+        .testimonial-stars { display:flex; gap:6px; margin-bottom:2rem; position:relative; z-index:1; }
+        .testimonial-stars svg { width:24px; height:24px; fill:var(--accent-yellow); }
+        .testimonial-text { font-size:1.35rem; line-height:2; color:var(--cream); margin-bottom:2.5rem; font-style:italic; position:relative; z-index:1; flex-grow:1; }
+        .testimonial-author { display:flex; align-items:center; gap:1.5rem; position:relative; z-index:1; }
+        .testimonial-avatar { width:64px; height:64px; background: var(--accent-green); display:flex; align-items:center; justify-content:center; font-family:var(--display); font-size:1.5rem; color:var(--black); font-weight:600; flex-shrink:0; }
+        .testimonial-info h4 { font-family:var(--display); font-size:1.3rem; letter-spacing:0.05em; margin-bottom:0.3rem; }
+        .testimonial-info span { font-size:0.95rem; color:var(--cream-dim); }
+        .testimonials-note { text-align:center; margin-top:4rem; padding:2.5rem; background:rgba(0,155,58,0.08); border:1px dashed rgba(254,209,0,0.3); position: relative; z-index: 1; }
+        .testimonials-note p { color:var(--cream-dim); font-size:1.05rem; line-height:1.8; }
+        .testimonials-note strong { color:var(--accent-yellow); font-weight:600; }
+        .testimonials-cta { text-align:center; margin-top:3rem; padding:3rem; background:rgba(0,155,58,0.05); border:1px solid rgba(255,215,0,0.2); border-radius:12px; position: relative; z-index: 1; }
+        .testimonials-cta h3 { font-family:var(--display); font-size:2rem; letter-spacing:0.05em; margin-bottom:1rem; color:var(--accent-yellow); }
+        .testimonials-cta p { color:var(--cream-dim); font-size:1.1rem; margin-bottom:2rem; }
+        .review-buttons { display:flex; gap:1.5rem; justify-content:center; flex-wrap:wrap; }
+        .review-btn { display:inline-flex; align-items:center; gap:0.8rem; font-family:var(--display); font-size:1.1rem; letter-spacing:0.1em; padding:1rem 2rem; text-decoration:none; transition:0.3s; border-radius:4px; }
+        .review-btn-google { background:linear-gradient(135deg, #4285F4, #34A853); color:var(--cream); box-shadow: 0 4px 15px rgba(66,133,244,0.3); }
+        .review-btn-google:hover { transform:translateY(-3px); box-shadow: 0 8px 30px rgba(66,133,244,0.5); }
+        .review-btn-facebook { background:linear-gradient(135deg, #1877F2, #0C63D4); color:var(--cream); box-shadow: 0 4px 15px rgba(24,119,242,0.3); }
+        .review-btn-facebook:hover { transform:translateY(-3px); box-shadow: 0 8px 30px rgba(24,119,242,0.5); }
+        .review-btn svg { width:24px; height:24px; }
+        
+        /* Gallery */
+        .gallery { position: relative; background: var(--charcoal); overflow: hidden; }
+        .gallery-header { text-align: center; margin-bottom: 4rem; position: relative; z-index: 1; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 250px); gap: 1rem; position: relative; z-index: 1; }
+        .gallery-item { position:relative; overflow:hidden; cursor:pointer; background:linear-gradient(135deg, var(--ash), var(--black)); }
+        .gallery-item:first-child { grid-column:span 2; grid-row:span 2; }
+        .gallery-placeholder { width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:1rem; transition:0.2s; }
+        .gallery-placeholder svg { width:40px; height:40px; margin-bottom:0.5rem; opacity:0.3; stroke:var(--accent-green); }
+        .gallery-placeholder span { font-size:0.8rem; color:var(--cream-dim); opacity:0.5; }
+        .gallery-item:first-child .gallery-placeholder svg { width:60px; height:60px; }
+        .gallery-item:first-child .gallery-placeholder span { font-size:0.9rem; }
+        .gallery-cta { text-align:center; margin-top:4rem; position: relative; z-index: 1; }
+        .gallery-cta p { color:var(--cream-dim); margin-bottom:1rem; }
+        .instagram-btn { display:inline-flex; align-items:center; gap:0.5rem; font-family:var(--display); font-size:1rem; letter-spacing:0.1em; color:var(--cream); text-decoration:none; padding:0.8rem 1.5rem; border:2px solid var(--accent-yellow); transition:0.2s; }
+        .instagram-btn:hover { background:var(--accent-yellow); color:var(--black); }
+        .instagram-btn svg { width:20px; height:20px; }
+        
+        /* Shop */
+        .shop { position: relative; background: linear-gradient(180deg, var(--charcoal) 0%, var(--black) 100%); overflow: hidden; }
+        .shop::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 50%, rgba(254,209,0,0.08) 0%, transparent 60%); pointer-events:none; z-index: 0; }
+        .shop::after { display: none; }
+        .shop-header { text-align: center; margin-bottom: 4rem; position: relative; z-index: 1; }
+        .shop-subtitle { text-align: center; color: var(--cream-dim); font-size: 1.2rem; margin-top: -1.5rem; margin-bottom: 3rem; position: relative; z-index: 1; }
+        .shop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; position: relative; z-index: 1; }
+        .bundle-card { grid-column: 1 / -1 !important; max-width: 900px; margin: 3rem auto 0; }
+        .product-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 2.5rem; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden; }
+        .product-card:hover { background: rgba(255,255,255,0.06); transform: translateY(-5px); border-color: var(--accent-yellow); }
+        .product-image { width: 120px; height: 160px; margin: 0 auto 1.5rem; background: var(--accent-yellow); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+        .product-image svg { width: 50px; height: 50px; stroke: var(--black); }
+        .product-name { font-family: var(--display); font-size: 1.8rem; margin-bottom: 0.5rem; }
+        .product-tagline { color: var(--accent-yellow); font-size: 0.95rem; margin-bottom: 1rem; }
+        .product-price { font-family: var(--display); font-size: 2rem; color: var(--accent-green); margin-bottom: 1rem; }
+        .product-desc { color: var(--cream-dim); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1.5rem; }
+        .product-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.8rem 1.5rem; background: var(--accent-green); color: var(--black); text-decoration: none; border-radius: 50px; font-weight: 500; transition: 0.3s; }
+        .product-btn:hover { background: var(--accent-yellow); color: var(--black); }
+        .product-btn svg { width: 18px; height: 18px; }
+        .bundle-card { border: 3px solid var(--accent-green); background: linear-gradient(135deg, rgba(124,252,0,0.08), rgba(255,215,0,0.05)); }
+        .bundle-card:hover { border-color: var(--accent-yellow); box-shadow: 0 10px 40px rgba(0,155,58,0.2); }
+        .bundle-badge { position: absolute; top: 1rem; right: 1rem; background: var(--accent-green); color: var(--black); font-family: var(--display); font-size: 0.85rem; letter-spacing: 0.1em; padding: 0.5rem 1rem; font-weight: 600; animation: pulseBadge 2s ease-in-out infinite; }
+        @keyframes pulseBadge { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05)} }
+        .original-price { font-size: 1.2rem; color: var(--cream-dim); text-decoration: line-through; opacity: 0.6; margin-left: 0.5rem; }
+        
+        /* Wooden Sign Styles - Arrow Shaped Directional Signs */
+        .wooden-sign { 
+            position: relative; 
+            padding: 1.2rem 3rem 1.2rem 2rem; 
+            font-family: var(--handwritten); 
+            font-size: 1.3rem; 
+            color: var(--cream); 
+            text-decoration: none; 
+            text-align: center; 
+            display: inline-block; 
+            transition: all 0.3s ease;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%, 10px 50%);
+        }
+        .wooden-sign::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, transparent 50%, rgba(0,0,0,0.1) 100%);
+            pointer-events: none;
+        }
+        .wooden-sign::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                repeating-linear-gradient(90deg, rgba(0,0,0,0.03) 0px, transparent 1px, transparent 2px, rgba(0,0,0,0.03) 3px),
+                repeating-linear-gradient(0deg, rgba(0,0,0,0.02) 0px, transparent 1px, transparent 3px, rgba(0,0,0,0.02) 4px);
+            pointer-events: none;
+        }
+        .wooden-sign:hover {
+            transform: translateY(-3px) rotate(0deg);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.15);
+        }
+        
+        
+        /* Contact */
+        .contact { position: relative; background: var(--charcoal); overflow: hidden; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 4rem; position: relative; z-index: 1; }
+        .contact-info h2 { font-family:var(--display); font-size:clamp(2.5rem,5vw,3.5rem); margin-bottom:2rem; line-height:1.1; }
+        .contact-info p { color:var(--cream-dim); font-size:1.1rem; margin-bottom:2rem; line-height:1.7; }
+        .contact-methods { display:flex; flex-direction:column; gap:1rem; margin-bottom:2rem; }
+        .contact-method { display:flex; align-items:center; gap:1rem; color:var(--cream); text-decoration:none; transition:0.2s; }
+        .contact-method:hover { color:var(--accent-yellow); }
+        .contact-method:nth-child(odd) svg { width:24px; height:24px; stroke:var(--accent-green); }
+        .contact-method:nth-child(even) svg { width:24px; height:24px; stroke:var(--accent-yellow); }
+        .contact-social { display:flex; gap:1rem; }
+        .social-link { width:50px; height:50px; display:flex; align-items:center; justify-content:center; background:rgba(0,155,58,0.15); border:1px solid rgba(0,155,58,0.3); transition:0.2s; }
+        .social-link:hover { background:var(--accent-green); border-color:var(--accent-green); }
+        .social-link svg { width:24px; height:24px; stroke:var(--cream); transition:0.2s; }
+        .social-link:hover svg { stroke:var(--black); }
+        .contact-form-wrapper { background:rgba(10,10,10,0.6); border:1px solid rgba(0,155,58,0.25); padding:3rem; }
+        .contact-form-title { font-family:var(--display); font-size:1.5rem; letter-spacing:0.1em; margin-bottom:2rem; text-align:center; }
+        .form-group { margin-bottom:1rem; }
+        .form-label { display:block; font-size:0.9rem; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.5rem; color:var(--cream-dim); }
+        .form-label .optional { font-size:0.75rem; color:rgba(255,248,231,0.4); text-transform:none; letter-spacing:normal; }
+        .form-input, .form-textarea, .form-select { width:100%; padding:1rem; background:rgba(45,45,45,0.5); border:1px solid rgba(0,155,58,0.15); color:var(--cream); font-family:var(--body); font-size:1rem; transition:0.2s; }
+        .form-input:focus, .form-textarea:focus, .form-select:focus { outline:none; border-color:var(--accent-green); background:rgba(45,45,45,0.8); }
+        .form-input::placeholder, .form-textarea::placeholder { color:rgba(255,248,231,0.3); }
+        .form-select { cursor:pointer; appearance:none; background-image:url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23FFD700' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 1rem center; padding-right:3rem; }
+        .form-select option { background:var(--charcoal); color:var(--cream); }
+        .form-textarea { min-height:150px; resize:vertical; }
+        .form-submit { width:100%; margin-top:1rem; }
+        
+        /* Footer */
+        .footer { background:#1a1a1a; border-top:1px solid rgba(0,155,58,0.2); padding:0; }
+        .footer-content { display:flex; flex-direction:column; align-items:center; gap:2rem; text-align:center; }
+        .footer-logo { height: 40px; width: auto; mix-blend-mode: lighten; }
+        .footer-logo-text { font-family: var(--display); font-size: 1.8rem; letter-spacing: 0.15em; color: var(--accent-yellow); text-decoration: none; }
+        .footer-tagline { font-family: var(--accent); font-style: italic; font-size: 1.1rem; color: var(--accent-yellow); margin: 0.5rem 0 1.5rem; letter-spacing: 0.05em; }
+        .footer-links { display:flex; gap:1rem; list-style:none; flex-wrap:wrap; justify-content:center; align-items:center; }
+        .footer-links li { display:flex; align-items:center; }
+        .footer-links a { color:var(--cream-dim); text-decoration:none; font-size:0.9rem; transition:0.2s; font-family:var(--display); letter-spacing:0.1em; }
+        .footer-links a:hover { color:var(--accent-yellow); }
+        .footer-links-divider { color:var(--cream-dim); opacity:0.3; margin:0 0.5rem; }
+        .footer-social { display:flex; gap:1rem; margin-top:0.5rem; }
+        .footer-social-link { width:40px; height:40px; display:flex; align-items:center; justify-content:center; background:rgba(0,155,58,0.15); border:1px solid rgba(0,155,58,0.3); transition:0.2s; border-radius:50%; }
+        .footer-social-link:hover { background:var(--accent-green); border-color:var(--accent-green); transform:translateY(-2px); }
+        .footer-social-link svg { width:20px; height:20px; stroke:var(--cream); transition:0.2s; }
+        .footer-social-link:hover svg { stroke:var(--black); }
+        .footer-bottom { margin-top:2rem; padding-top:2rem; border-top:1px solid rgba(255,248,231,0.1); text-align:center; }
+        .footer-bottom p { color:rgba(255,248,231,0.4); font-size:0.85rem; }
+        .footer-checker { height:10px; background:repeating-linear-gradient(90deg, var(--accent-green) 0px, var(--accent-green) 20px, var(--accent-yellow) 20px, var(--accent-yellow) 40px, var(--black) 40px, var(--black) 60px); margin-top:2rem; }
+        
+        /* WhatsApp Floating Button */
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(37,211,102,0.4); z-index: 99; transition: all 0.3s ease; opacity: 0; transform: translateY(20px); animation: whatsappFadeIn 0.5s ease-out 2s forwards; text-decoration: none; }
+        .whatsapp-float:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 8px 20px rgba(37,211,102,0.6); }
+        .whatsapp-float svg { width: 32px; height: 32px; fill: white; }
+        @keyframes whatsappFadeIn { to { opacity: 1; transform: translateY(0); } }
+        
+        /* Animations - Removed */
+        
+        /* Responsive */
+        @media (max-width:1200px) { .services-grid { grid-template-columns:repeat(2,1fr); } }
+        @media (max-width:768px) { .whatsapp-float { width: 48px; height: 48px; bottom: 1.5rem; right: 1.5rem; } .whatsapp-float svg { width: 28px; height: 28px; } }
+        @media (max-width:992px) {
+            .about-grid { grid-template-columns:1fr; gap:2rem; }
+            .about-content { order:2; }
+            .about-visual { order:1; height:350px; }
+            .about-badge { bottom:-20px; right:20px; width:120px; height:120px; }
+            .about-badge-number { font-size:2.5rem; }
+            .schedule-grid { grid-template-columns: 1fr; }
+            .truck-status { padding: 2rem; }
+            .menu-content { grid-template-columns:1fr; }
+            .menu-categories { order:2; }
+            .menu-visual { order:1; }
+            .testimonials-grid { grid-template-columns:1fr; }
+            .gallery-grid { grid-template-columns:repeat(2,1fr); grid-template-rows:repeat(3,200px); }
+            .gallery-item:first-child { grid-column:span 2; grid-row:span 1; }
+            .shop-grid { grid-template-columns:repeat(2,1fr); }
+            .bundle-card { grid-column: 1 / -1 !important; max-width: 100%; }
+            .contact-grid { grid-template-columns:1fr; }
+        }
+        @media (max-width:768px) {
+            .section-padding { padding:5rem 0; }
+            .nav-logo { height: 75px; }
+            .hero-logo { height: 242px; }
+            .services-grid { grid-template-columns:1fr; }
+            .menu-categories { grid-template-columns:1fr; }
+            .about-features { grid-template-columns:1fr; }
+            .testimonials-grid { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:1.5rem; padding-bottom:1rem; -webkit-overflow-scrolling:touch; scrollbar-width:thin; scrollbar-color:var(--accent-yellow) var(--charcoal); }
+            .testimonials-grid::-webkit-scrollbar { height:8px; }
+            .testimonials-grid::-webkit-scrollbar-track { background:var(--charcoal); border-radius:4px; }
+            .testimonials-grid::-webkit-scrollbar-thumb { background:var(--accent-yellow); border-radius:4px; }
+            .testimonial-card { min-width:85vw; scroll-snap-align:center; }
+            .testimonial-text { font-size:1.2rem; }
+            .review-buttons { flex-direction:column; }
+            .review-btn { width:100%; justify-content:center; }
+            .gallery-grid { grid-template-columns:1fr; grid-template-rows:repeat(5,180px); }
+            .gallery-item:first-child { grid-column:span 1; grid-row:span 1; }
+            .shop-grid { grid-template-columns:1fr; }
+            .signpost .wooden-sign { min-width: 200px; font-size: 1.2rem; }
+            .signpost-pole { width: 15px; }
+            .footer-links { flex-direction:column; gap:0.5rem; }
+            .footer-links-divider { display:none; }
+            .hero-scroll { display:none; }
+        }
+        @media (max-width:480px) {
+            .hero-ctas { flex-direction:column; width:100%; }
+            .btn { width:100%; justify-content:center; }
+            .contact-form-wrapper { padding:2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="#hero"><img src="images/logo.png" alt="The Smoking Drum" class="nav-logo"></a>
+            <ul class="nav-links" id="navLinks">
+                <li class="nav-menu-logo">
+                    <img src="images/logo.png" alt="The Smoking Drum" class="burger-logo">
+                </li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#catering" class="nav-link">Catering</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Book Now</a>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero palm-corner-tl palm-corner-br" id="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="images/background/tropicalview3.avif" alt="Jamaica Palm Trees and Ocean">
+            </div>
+            <div class="hero-slide">
+                <img src="images/background/tropicalview4.avif" alt="Caribbean Sunset Beach">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div>
+                <img src="images/logo.png" alt="The Smoking Drum" class="hero-logo">
+                <h1 class="hero-tagline">6 YEARS OF CARIBBEAN FIRE</h1>
+                <div class="hero-ctas">
+                    <a href="#catering" class="hero-btn hero-btn-primary">OUR SERVICES</a>
+                    <a href="#contact" class="hero-btn hero-btn-secondary">BOOK CATERING</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-dots">
+            <button class="hero-dot active" data-slide="0"></button>
+            <button class="hero-dot" data-slide="1"></button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <span class="section-label" style="justify-content: center;">Our Story</span>
+                <h2 class="section-title">Authentic Caribbean<br><span class="text-gradient">Brought to Scotland</span></h2>
+                <p class="about-text">For <strong>6 years</strong>, we've been cooking with <strong>passion and soul</strong> in the South of England. Every dish tells a story—recipes passed down through generations, perfected with love in our kitchen, and shared with families who've made us part of their celebrations.</p>
+                <p class="about-text"><strong>Now it's time to bring that warmth and fire to Scotland.</strong> This isn't just food—it's soul food, made the way it should be. We believe in cooking from the heart, using the finest ingredients, and treating every event like we're feeding our own family.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Angled Divider -->
+    <div class="angled-divider" style="width: 100%; height: 200px; background: url('images/background/tropicalview3.avif') center/cover no-repeat; clip-path: polygon(0 30%, 100% 0, 100% 100%, 0 70%);"></div>
+
+    <!-- Gallery -->
+    <section class="gallery section-padding palm-corner-tl palm-corner-br" id="gallery">
+        <div class="container">
+            <div class="gallery-header reveal"><span class="section-label">The Visuals</span><h2 class="section-title">Food Gallery</h2></div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal"><img src="images/food/01-hero-full-plate-jerk-chicken.webp" alt="Full Caribbean plate with jerk chicken, rice and peas, curry goat, and sides" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                <div class="gallery-item reveal reveal-delay-1"><img src="images/food/03-curry-goat-pot.webp" alt="Slow-cooked curry goat in Dutch oven" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                <div class="gallery-item reveal reveal-delay-2"><img src="images/food/04-fried-plantain-bowl.webp" alt="Golden fried plantain with peppers" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                <div class="gallery-item reveal reveal-delay-3"><img src="images/food/02-takeaway-box-full-spread.webp" alt="Caribbean takeaway box with jerk chicken, rice and peas, plantain and sides" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                <div class="gallery-item reveal reveal-delay-4"><img src="images/food/07-jerk-chicken-on-grill-fire.webp" alt="Jerk chicken cooking over open flames" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            </div>
+            <div class="gallery-cta reveal"><p>See more on our Instagram</p><a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="instagram-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@smokingdrumcaribbean</a></div>
+        </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="shop section-padding palm-corner-tl palm-corner-br" id="shop">
+        <div class="container">
+            <div class="shop-header reveal">
+                <span class="section-label">Homemade Sauces</span>
+                <h2 class="section-title">SHOP</h2>
+            </div>
+            <p class="shop-subtitle reveal">Authentic Caribbean flavours, bottled with love</p>
+            <div class="shop-grid">
+                <!-- Hot Honey -->
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="product-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="product-name">HOT HONEY</h3>
+                    <p class="product-tagline">Sweet Heat Perfection</p>
+                    <p class="product-price">£8</p>
+                    <p class="product-desc">Golden honey infused with Scotch bonnet peppers. Perfect for drizzling on jerk chicken, pizza, or cornbread.</p>
+                    <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="product-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        Order via Instagram
+                    </a>
+                </div>
+
+                <!-- Jerk Mayo -->
+                <div class="product-card reveal reveal-delay-2">
+                    <div class="product-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="product-name">JERK MAYO</h3>
+                    <p class="product-tagline">Creamy Caribbean Kick</p>
+                    <p class="product-price">£6</p>
+                    <p class="product-desc">Rich mayonnaise blended with authentic jerk spices. Elevate your sandwiches, burgers, and wraps.</p>
+                    <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="product-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        Order via Instagram
+                    </a>
+                </div>
+
+                <!-- Pepper Sauce -->
+                <div class="product-card reveal reveal-delay-3">
+                    <div class="product-image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="product-name">PEPPER SAUCE</h3>
+                    <p class="product-tagline">Pure Island Fire</p>
+                    <p class="product-price">£6</p>
+                    <p class="product-desc">Traditional Caribbean pepper sauce with Scotch bonnets, herbs, and spices. Add authentic heat to any dish.</p>
+                    <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="product-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                        Order via Instagram
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3-Sauce Bundle - Best Value (Full Width at Bottom) -->
+            <div class="product-card bundle-card reveal reveal-delay-5">
+                <div class="bundle-badge">BEST VALUE</div>
+                <div class="product-image" style="background: linear-gradient(135deg, var(--accent-green), var(--accent-yellow));">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <h3 class="product-name">SAUCE TRIO BUNDLE</h3>
+                <p class="product-tagline">Get All Three Sauces</p>
+                <p class="product-price">£18 <span class="original-price">£20</span></p>
+                <p class="product-desc">Hot Honey + Jerk Mayo + Pepper Sauce. The complete Caribbean flavour collection - save £2!</p>
+                <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="product-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                    Order via Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="jamaica-vibe-strip">
+        <div class="jamaica-vibe-content">
+            <h3>FEEL THE ISLAND VIBE</h3>
+            <p>Authentic Caribbean soul, straight from Jamaica to Scotland</p>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section class="services section-padding" id="catering">
+        <div class="container">
+            <div class="services-header reveal">
+                <span class="section-label">What We Do</span>
+                <h2 class="section-title">CATERING SERVICES</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Private Catering -->
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">PRIVATE CATERING</h3>
+                    <p class="service-desc">Bring authentic Caribbean soul to your private celebrations. From intimate family gatherings to milestone birthdays, we create bespoke menus that make your event unforgettable. Every dish is cooked with passion and served with care.</p>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1.5rem;">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Local Catering -->
+                <div class="service-card reveal reveal-delay-2">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">LOCAL CATERING</h3>
+                    <p class="service-desc">Serving the local community with authentic Caribbean flavours. Whether it's a neighbourhood party, community event, or local gathering, we bring the warmth and fire of the Caribbean to Scotland. Real food, real soul.</p>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1.5rem;">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Corporate Catering -->
+                <div class="service-card reveal reveal-delay-3">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2"/>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">CORPORATE CATERING</h3>
+                    <p class="service-desc">Elevate your corporate events with Caribbean cuisine that sparks conversation. Team lunches, office parties, client events—we handle everything from setup to service. Professional, reliable, and delicious.</p>
+                    <a href="#contact" class="btn btn-primary" style="margin-top: 1.5rem;">
+                        Get a Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding" id="reviews">
+        <div class="container">
+            <div class="testimonials-header reveal"><span class="section-label">What People Say</span><h2 class="section-title">Real Reviews,<br><span class="text-gradient">Real Flavour</span></h2></div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <p class="testimonial-text">"The curry goat was incredible. Proper authentic, cooked with love and soul! Staff very polite. The portions are huge!"</p>
+                    <div class="testimonial-author"><div class="testimonial-avatar">JD</div><div class="testimonial-info"><h4>Jacey Daly</h4><span>Google Review</span></div></div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <p class="testimonial-text">"The best Caribbean food in Kent, and I have tried many. Have already ordered a big order for a BBQ in July."</p>
+                    <div class="testimonial-author"><div class="testimonial-avatar">JA</div><div class="testimonial-info"><h4>Jo Agyeman</h4><span>Google Review</span></div></div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <p class="testimonial-text">"Food was incredible, large portions, well seasoned and the Mac and cheese was amazing!! Will be ordering again 1000%"</p>
+                    <div class="testimonial-author"><div class="testimonial-avatar">EB</div><div class="testimonial-info"><h4>Elle Burns</h4><span>Facebook</span></div></div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-4">
+                    <span class="testimonial-quote">"</span>
+                    <div class="testimonial-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <p class="testimonial-text">"This was without a doubt one of the nicest deliveries I've ever received. The wings were incredible, juicy, full of flavour!"</p>
+                    <div class="testimonial-author"><div class="testimonial-avatar">KY</div><div class="testimonial-info"><h4>Kyle</h4><span>Google Review</span></div></div>
+                </div>
+            </div>
+            <div class="testimonials-note reveal"><p>These reviews are from our <strong>6 years serving South England</strong>. We're bringing the same quality, passion, and flavour to Scotland—be one of the first to experience it!</p></div>
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-family: var(--display); font-size: 1.5rem; color: var(--accent-yellow); letter-spacing: 0.1em;">★★★★★ 5.0 of 5 based on 50+ reviews</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section-padding palm-corner-tl palm-corner-br" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <span class="section-label">Get In Touch</span>
+                    <h2>Ready to Bring the<br><span class="text-gradient">Caribbean Heat?</span></h2>
+                    <p>Whether you're planning a corporate event, private party, local gathering, or just want to discuss your catering needs—we'd love to hear from you.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:caribbeancatering@gmail.com" class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>caribbeancatering@gmail.com</a>
+                        <a href="https://wa.me/447933503467" target="_blank" rel="noopener" class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>+44 7933 503467 <span style="font-size: 0.85rem; opacity: 0.7;">(WhatsApp)</span></a>
+                        <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="contact-method"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@smokingdrumcaribbean</a>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="https://facebook.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="https://tiktok.com/@smokingdrumcaribbean" target="_blank" rel="noopener" class="social-link" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal reveal-delay-2">
+                    <h3 class="contact-form-title">Book Your Event</h3>
+                    <form id="contactForm" action="https://formspree.io/f/mlgwnvzq" method="POST">
+                        <div class="form-group"><label for="name" class="form-label">Your Name</label><input type="text" id="name" name="name" class="form-input" placeholder="John Smith" required></div>
+                        <div class="form-group"><label for="email" class="form-label">Email Address</label><input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required></div>
+                        <div class="form-group"><label for="phone" class="form-label">Phone Number <span class="optional">(optional)</span></label><input type="tel" id="phone" name="phone" class="form-input" placeholder="+44 7123 456 789"></div>
+                        <div class="form-group"><label for="eventDate" class="form-label">Event Date</label><input type="date" id="eventDate" name="eventDate" class="form-input" required></div>
+                        <div class="form-group"><label for="eventType" class="form-label">Event Type</label><select id="eventType" name="eventType" class="form-select" required><option value="">Select event type...</option><option value="corporate">Corporate Event</option><option value="birthday">Birthday Party</option><option value="private">Private Party</option><option value="festival">Festival/Market</option><option value="community">Community Event</option><option value="other">Other</option></select></div>
+                        <div class="form-group"><label for="guestCount" class="form-label">Number of Guests</label><select id="guestCount" name="guestCount" class="form-select" required><option value="">Select guest count...</option><option value="1-20">1-20 guests</option><option value="21-50">21-50 guests</option><option value="51-100">51-100 guests</option><option value="101-200">101-200 guests</option><option value="200+">200+ guests</option></select></div>
+                        <div class="form-group"><label for="location" class="form-label">Location/Venue</label><input type="text" id="location" name="location" class="form-input" placeholder="Glasgow, Edinburgh, etc." required></div>
+                        <div class="form-group"><label for="budget" class="form-label">Budget Range <span class="optional">(optional)</span></label><select id="budget" name="budget" class="form-select"><option value="">Select budget range...</option><option value="under-500">Under £500</option><option value="500-1000">£500-£1,000</option><option value="1000-2000">£1,000-£2,000</option><option value="2000-5000">£2,000-£5,000</option><option value="5000+">£5,000+</option><option value="not-sure">Not Sure</option></select></div>
+                        <div class="form-group"><label for="dietary" class="form-label">Dietary Requirements <span class="optional">(optional)</span></label><input type="text" id="dietary" name="dietary" class="form-input" placeholder="Allergies, vegetarian, vegan, etc."></div>
+                        <div class="form-group"><label for="details" class="form-label">Additional Event Details</label><textarea id="details" name="details" class="form-textarea" placeholder="Tell us more about your event, special requests, or any other information..." required></textarea></div>
+                        <button type="submit" class="btn btn-primary form-submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>Send Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content" style="padding: 3rem 0 2rem;">
+                <div class="footer-logo-text">THE SMOKING DRUM</div>
+                <div class="footer-tagline">Serving Scotland with Caribbean Soul</div>
+                
+                <!-- Social Media Links -->
+                <div class="footer-social">
+                    <a href="https://instagram.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="footer-social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com/smokingdrumcaribbean" target="_blank" rel="noopener" class="footer-social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com/@smokingdrumcaribbean" target="_blank" rel="noopener" class="footer-social-link" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Contact Info -->
+                <div style="margin-top: 1rem;">
+                    <p style="color: var(--cream-dim); font-size: 0.95rem; margin-bottom: 0.5rem;">
+                        <a href="mailto:caribbeancatering@gmail.com" style="color: var(--cream-dim); text-decoration: none; transition: 0.2s;" onmouseover="this.style.color='var(--accent-yellow)'" onmouseout="this.style.color='var(--cream-dim)'">caribbeancatering@gmail.com</a>
+                    </p>
+                    <p style="color: var(--cream-dim); font-size: 0.95rem; margin-bottom: 0.5rem;">
+                        <a href="https://wa.me/447933503467" target="_blank" rel="noopener" style="color: var(--cream-dim); text-decoration: none; transition: 0.2s;" onmouseover="this.style.color='var(--accent-yellow)'" onmouseout="this.style.color='var(--cream-dim)'">+44 7933 503467 (WhatsApp)</a>
+                    </p>
+                </div>
+
+                <!-- Footer Links -->
+                <div style="margin-top: 1.5rem; display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="faq.html" style="color: var(--cream-dim); text-decoration: none; font-size: 0.9rem; transition: 0.3s;" onmouseover="this.style.color='var(--accent-yellow)'" onmouseout="this.style.color='var(--cream-dim)'">FAQ</a>
+                    <a href="privacy.html" style="color: var(--cream-dim); text-decoration: none; font-size: 0.9rem; transition: 0.3s;" onmouseover="this.style.color='var(--accent-yellow)'" onmouseout="this.style.color='var(--cream-dim)'">Privacy Policy</a>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Smoking Drum Caribbean. All rights reserved.</p>
+                    <p style="margin-top: 0.5rem; font-size: 0.8rem;">Authentic Caribbean catering in Scotland | 6 years of passion & soul</p>
+                </div>
+            </div>
+            <div class="footer-checker"></div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/447933503467" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script>
+        const nav=document.getElementById('nav'),navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
+        window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>50)});
+        navToggle.addEventListener('click',()=>{navToggle.classList.toggle('active');navLinks.classList.toggle('active')});
+        document.querySelectorAll('.nav-link').forEach(l=>l.addEventListener('click',()=>{navToggle.classList.remove('active');navLinks.classList.remove('active')}));
+        
+        const reveals=document.querySelectorAll('.reveal');
+        const revealOnScroll=()=>{reveals.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-150)el.classList.add('active')})};
+        window.addEventListener('scroll',revealOnScroll);window.addEventListener('load',revealOnScroll);
+        
+        document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t){window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-80,behavior:'smooth'})}})});
+        
+        document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const btn=this.querySelector('.form-submit'),orig=btn.innerHTML;btn.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Sending...';btn.disabled=true;fetch(this.action,{method:'POST',body:new FormData(this),headers:{'Accept':'application/json'}}).then(response=>{if(response.ok){btn.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Message Sent!';btn.style.background='#10B981';this.reset();setTimeout(()=>{btn.innerHTML=orig;btn.style.background='';btn.disabled=false},3000)}else{btn.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Error - Try Again';btn.style.background='#EF4444';setTimeout(()=>{btn.innerHTML=orig;btn.style.background='';btn.disabled=false},3000)}}).catch(error=>{btn.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>Error - Try Again';btn.style.background='#EF4444';setTimeout(()=>{btn.innerHTML=orig;btn.style.background='';btn.disabled=false},3000)})});
+        
+        // Hero Slider
+        const slides=document.querySelectorAll('.hero-slide'),dots=document.querySelectorAll('.hero-dot');
+        let currentSlide=0;
+        const showSlide=n=>{slides.forEach((s,i)=>{s.classList.toggle('active',i===n)});dots.forEach((d,i)=>{d.classList.toggle('active',i===n)})};
+        const nextSlide=()=>{currentSlide=(currentSlide+1)%slides.length;showSlide(currentSlide)};
+        setInterval(nextSlide,5000);
+        dots.forEach((d,i)=>{d.addEventListener('click',()=>{currentSlide=i;showSlide(currentSlide)})});
+        
+        // Auto-scroll reviews
+        const tg=document.querySelector('.testimonials-grid');
+        let scrollSpeed=1,scrollPaused=false,scrollId;
+        function autoScroll(){
+            scrollId=setInterval(()=>{
+                if(!scrollPaused){
+                    tg.scrollLeft+=scrollSpeed;
+                    if(tg.scrollLeft>=tg.scrollWidth-tg.clientWidth){
+                        tg.scrollLeft=0;
+                    }
+                }
+            },30);
+        }
+        tg.addEventListener('mouseenter',()=>scrollPaused=true);
+        tg.addEventListener('mouseleave',()=>scrollPaused=false);
+        tg.addEventListener('touchstart',()=>scrollPaused=true);
+        tg.addEventListener('touchend',()=>{setTimeout(()=>scrollPaused=false,2000)});
+        autoScroll();
+    </script>
+</body>
+</html>
